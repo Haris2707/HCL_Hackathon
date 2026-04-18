@@ -291,7 +291,7 @@ function App() {
       <header className="hero">
         <div>
           <p className="eyebrow">Retail Ordering Website</p>
-          <h1>Pizza, cold drinks, and breads in one quick demo flow.</h1>
+          <h1>Retail Ordering System.</h1>
           <p className="hero-copy">
             Browse the menu, filter by category, add items to cart, place an
             order, apply offers, and review order history without touching the
